@@ -1,16 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hi, I'm Mateen Muzafar<br><br>M.Sc. Student in Genomics, Informatics, Mathematics & AI for Health and Environment<br>Université Paris-Saclay 🇫🇷<br><br>Research Intern @ CNRS | Institut de Biologie Intégrative de la Cellule (I2BC)<br><br>🧬 About Me<br><br>I'm a graduate student specializing in bioinformatics, computational biology, and proteomics, with a strong interest in applying machine learning, statistical modeling, and data-driven approaches to biological research.<br><br>At CNRS–I2BC, I am developing computational workflows for mass spectrometry–based proteomics, focusing on peptide identification, database search optimization, post-translational modification (PTM) analysis, false discovery rate (FDR) estimation, and reproducible data analysis using R and Python.<br><br>I enjoy building reproducible, scalable, and open scientific tools that transform complex biological data into meaningful insights.<br><br>🔬 Research Interests<br>Bioinformatics<br>Computational Biology<br>Proteomics & Mass Spectrometry<br>Genomics<br>Machine Learning for Biological Data<br>Artificial Intelligence in Healthcare<br>Statistical Genomics<br>Reproducible Scientific Computing<br>🚀 Current Focus<br>Mass spectrometry data analysis<br>MSFragger & FragPipe workflows<br>Open Search vs. Closed Search comparison<br>PTM identification<br>Decoy PSM reassignment<br>Statistical analysis and visualization in R<br>Reproducible bioinformatics pipelines<br>💻 Tech Stack<br><br>Languages: Python • R • SQL • Bash<br><br>Bioinformatics: MSFragger • FragPipe • Linux • NCBI • Ensembl • UniProt • KEGG<br><br>Data Science: Machine Learning • Deep Learning • ggplot2 • tidyverse • Power BI • Tableau<br><br>Tools: Git • GitHub • Jupyter • VS Code • Microsoft Azure<br><br>🌟 Featured Projects<br>🧬 Proteomics Data Analysis Pipeline<br>🔍 MSFragger Open Search & PTM Analysis<br>📊 Decoy PSM Reassignment & FDR Estimation<br>🤖 Cancer Subtype Prediction using Machine Learning<br>📈 Biological Data Visualization & Statistical Analysis<br>📚 Publications<br><br>📖 Author and co-author of peer-reviewed publications in bioinformatics, computational biology, and precision oncology, with ongoing research in proteomics and machine learning.<br><br>🎯 Career Goal<br><br>To contribute to impactful research at the intersection of bioinformatics, proteomics, artificial intelligence, and precision medicine, while developing open, reproducible computational solutions for biological data analysis.<br><br>🌍 Connect With Me<br>💼 LinkedIn<br>📧 Email<br>🎓 Google Scholar: Mateen Muzafar<br>🧬 ORCID: https://orcid.org/0009-0007-1081-8331<br>💡 Personal Motto<br><br>"Transforming biological data into meaningful discoveries through computation, reproducible research, and artificial intelligence."
 
-<!--
-**mateen-muzafar/mateen-muzafar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mateen_muzafar_17898) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mateen_muzafar) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Mateen Muzafar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mateenmuzafar006@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat-square&logo=r&logoColor=white) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=flat-square&logo=rescript&logoColor=e34c4c) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=flat-square&logo=openstack&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat-square&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mateen-muzafar&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=mateen-muzafar&theme=default_repocard&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mateen-muzafar&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=mateen-muzafar&theme=transparent&no-frame=true&no-bg=false&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=mateen-muzafar&limit=5&theme=default&combine_all_yearly_contributions=true)
+
+---
+[![](https://komarev.com/ghpvc/?username=mateen-muzafar&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
